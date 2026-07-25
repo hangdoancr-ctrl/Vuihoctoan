@@ -1,0 +1,6 @@
+{
+  "name": "Học Liệu Tương Tác - Digital Learning Hub",
+  "description": "Ứng dụng tạo và chơi học liệu điện tử tương tác (Trắc nghiệm, Flashcard, Vòng quay may mắn, Nối từ, Đường lên đỉnh núi) dành cho giáo viên và học sinh với AI Gemini hỗ trợ sáng tạo nội dung tự động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
